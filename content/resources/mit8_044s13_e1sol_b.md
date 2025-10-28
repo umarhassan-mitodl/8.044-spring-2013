@@ -4,8 +4,6 @@ description: This file contains information regarding exam 1 solution.
 file: /courses/8-044-statistical-physics-i-spring-2013/101cef96975a3f9dcb6d1e4fc03d5a10_MIT8_044S13_E1sol_b.pdf
 file_size: 169205
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

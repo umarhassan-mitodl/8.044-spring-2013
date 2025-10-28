@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides the lecture notes, slides, and suggested readings
   for each session of the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -250,7 +248,7 @@ No Readings
 
 \[B&B\] Section 20.2: Obtaining the Functions of State, and Section 21.6: Heat Capacity of a Diatomic Gas
 
-Strickler, S. J. "[Electronic Partition Function Paradox](http://dx.doi.org/10.1021/ed043p364)." _Journal of Chemical Education_ 43, no. 7 (1996): 364.
+Strickler, S. J. "{{% resource_link "aecf139b-a54b-4530-af2b-a9c5f6046d7b" "Electronic Partition Function Paradox" %}}." _Journal of Chemical Education_ 43, no. 7 (1996): 364.
 
 
 {{< tdclose >}}

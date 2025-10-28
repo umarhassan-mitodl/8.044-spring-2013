@@ -5,8 +5,6 @@ description: 'This resource contains information regarding maxwell relations: a 
 file: /courses/8-044-statistical-physics-i-spring-2013/6a9cad96004b4d19eedb1ac9f7942e3b_MIT8_044S13_notes.Max.pdf
 file_size: 92052
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

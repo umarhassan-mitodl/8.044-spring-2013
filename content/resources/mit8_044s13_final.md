@@ -4,8 +4,6 @@ description: 'This file contains information regarding final exam. '
 file: /courses/8-044-statistical-physics-i-spring-2013/27d79144664793039a264b1564296b8f_MIT8_044S13_Final.pdf
 file_size: 228173
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

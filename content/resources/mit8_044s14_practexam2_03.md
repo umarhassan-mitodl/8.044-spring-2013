@@ -4,8 +4,6 @@ description: ''
 file: /courses/8-044-statistical-physics-i-spring-2013/211a07193ed249926eec9119eccfdf6f_MIT8_044S14_practexam2_03.pdf
 file_size: 121338
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
